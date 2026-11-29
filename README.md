@@ -59,6 +59,7 @@ Built-in BYOK in commercial tools.
 
 ## Writing and research
 
+- [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper) — Windows hotkey menu that runs your prompts on text selected in any app.
 - [Glarity](https://github.com/sparticleinc/chatgpt-google-summary-extension) — Browser extension that summarizes search results and YouTube.
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous research agent producing long-form reports.
 - [Khoj](https://github.com/khoj-ai/khoj) — Personal AI across browser, desktop, and plugins.
