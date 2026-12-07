@@ -62,6 +62,7 @@ Built-in BYOK in commercial tools.
 - [Glarity](https://github.com/sparticleinc/chatgpt-google-summary-extension) — Browser extension that summarizes search results and YouTube.
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous research agent producing long-form reports.
 - [Khoj](https://github.com/khoj-ai/khoj) — Personal AI across browser, desktop, and plugins.
+- [Knovum](https://github.com/madebyzan/knovum) — Desktop knowledge base that answers from your own notes, PDFs and recordings.
 - [Novel](https://github.com/steven-tey/novel) — Notion-style editor with AI commands.
 - [OpenGrammar](https://github.com/swadhinbiswas/opengrammar) — Open-source Grammarly alternative.
 - [Perplexica](https://github.com/ItzCrazyKns/Perplexica) — Open-source Perplexity-style search.
