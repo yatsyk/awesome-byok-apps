@@ -79,6 +79,7 @@ Built-in BYOK in commercial tools.
 - [Langflow](https://github.com/langflow-ai/langflow) — Visual AI builder with provider setup and global variables.
 - [n8n](https://n8n.io) — Workflow automation with node-level LLM provider credentials.
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — Self-hosted autonomous agent framework.
+- [Taskade](https://www.taskade.com) — AI workspace whose agents, app builder, and automations run on your own provider key.
 
 ## Image, audio, and voice
 
