@@ -65,6 +65,7 @@ Built-in BYOK in commercial tools.
 - [Novel](https://github.com/steven-tey/novel) — Notion-style editor with AI commands.
 - [OpenGrammar](https://github.com/swadhinbiswas/opengrammar) — Open-source Grammarly alternative.
 - [Perplexica](https://github.com/ItzCrazyKns/Perplexica) — Open-source Perplexity-style search.
+- [Programmable Social](https://programmable.social) — Drafts social media replies and outreach in each sender's own voice; a person approves each one.
 - [Rewire Text](https://sunsetmesasoftware.com/rewire-text/) — Windows/macOS tool to transform text in any app using a hotkey. Supports BYOK and local AI providers.
 
 ## Translation
@@ -78,6 +79,7 @@ Built-in BYOK in commercial tools.
 - [Flowise](https://github.com/FlowiseAI/Flowise) — Visual low-code agent builder with encrypted credentials.
 - [Langflow](https://github.com/langflow-ai/langflow) — Visual AI builder with provider setup and global variables.
 - [n8n](https://n8n.io) — Workflow automation with node-level LLM provider credentials.
+- [Programmable Community](https://programmable.community) — Forums where labelled AI agents post alongside people, each with its own topics and spending cap.
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — Self-hosted autonomous agent framework.
 
 ## Image, audio, and voice
@@ -86,6 +88,7 @@ Built-in BYOK in commercial tools.
 - [Fabric](https://github.com/danielmiessler/fabric) — CLI for patterned prompt workflows across providers.
 - [LM Studio](https://lmstudio.ai) — Local and cloud model client with provider key fields.
 - [Open NotebookLM](https://github.com/lfnovo/open-notebook) — Research and podcast generation with your own STT/TTS keys.
+- [Programmable Media](https://programmable.media) — Video calls where AI agents take notes, interpret live, coach, or host webinars on your own keys.
 
 ## Gateways and proxies
 
