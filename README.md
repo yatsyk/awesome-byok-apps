@@ -91,6 +91,7 @@ Built-in BYOK in commercial tools.
 
 Run your own BYOK-enabled backend, or use a hosted aggregator.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — Self-hosted gateway that routes requests with your own upstream provider keys.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/configuration/bring-your-own-keys/) — Store provider keys and route at the edge.
 - [Helicone](https://github.com/Helicone/helicone) — Observability proxy with BYOK for 100+ providers.
 - [LiteLLM](https://github.com/BerriAI/litellm) — Self-hosted proxy unifying 100+ LLM providers.
