@@ -32,7 +32,7 @@ Multi-provider chat clients — paste your provider key and go.
 - [LibreChat](https://github.com/danny-avila/LibreChat) — Multi-provider ChatGPT clone with agents, MCP, and RAG.
 - [LobeChat](https://github.com/lobehub/lobe-chat) — Polished multi-provider chat with plugins and MCP support.
 - [NextChat](https://github.com/ChatGPTNextWeb/NextChat) — Cross-platform (web and Tauri) ChatGPT clone.
-- [Notchi](https://notch.website/connectors) — Personal AI for Mac in the notch; local-first chats on your Mac, no account needed, BYOK/managed models, 50+ connected apps (inference via chosen provider, not offline). - [Open WebUI](https://github.com/open-webui/open-webui) — Self-hosted platform for Ollama and OpenAI with RAG.
+- [Notchi](https://notch.website/connectors) — Personal AI for Mac in the notch; local-first chats on your Mac, no account needed, BYOK/managed models, 50+ connected apps (inference via chosen provider, not offline).
 - [Open WebUI](https://github.com/open-webui/open-webui) — Self-hosted platform for Ollama and OpenAI with RAG.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) — Power-user roleplay frontend with per-user secrets.
 - [TypingMind](https://www.typingmind.com) — Polished web client with AES-encrypted local storage.
