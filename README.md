@@ -59,6 +59,7 @@ Built-in BYOK in commercial tools.
 
 ## Writing and research
 
+- [Book Conqueror](https://bookconqueror.com) — Mac PDF reader; ask about your book with a Gemini, Groq, or OpenRouter key.
 - [Glarity](https://github.com/sparticleinc/chatgpt-google-summary-extension) — Browser extension that summarizes search results and YouTube.
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous research agent producing long-form reports.
 - [Khoj](https://github.com/khoj-ai/khoj) — Personal AI across browser, desktop, and plugins.
