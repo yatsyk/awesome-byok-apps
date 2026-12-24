@@ -117,6 +117,7 @@ Where to get API keys.
 - [OpenRouter](https://openrouter.ai/keys) — One key for hundreds of models across providers.
 - [Perplexity](https://www.perplexity.ai/settings/api) — Sonar search-grounded models.
 - [Replicate](https://replicate.com/account/api-tokens) — Run open-source models via HTTP.
+- [Seb AI](https://sebaioffical.lovable.app/api/sebaiapi) — Free S1/S2/Coder/S3 and premium S4 models by Seb AI Inc; tools and reasoning.
 - [Together AI](https://api.together.xyz/settings/api-keys) — Hosted open-weights inference.
 - [xAI](https://console.x.ai) — Grok models.
 
