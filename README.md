@@ -69,6 +69,7 @@ Built-in BYOK in commercial tools.
 
 ## Translation
 
+- [KanaPanel](https://kanapanel.com) — Reads Japanese comics with AI and shows the words as large text for low vision.
 - [NextAI Translator](https://github.com/nextai-translator/nextai-translator) — Extension and desktop translator across many providers.
 - [Read Frog](https://github.com/mengxi-ream/read-frog) — Immersive-translation browser extension with 20+ providers.
 
