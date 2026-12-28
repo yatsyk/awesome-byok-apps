@@ -70,6 +70,7 @@ Built-in BYOK in commercial tools.
 ## Translation
 
 - [NextAI Translator](https://github.com/nextai-translator/nextai-translator) — Extension and desktop translator across many providers.
+- [Nola Translator](https://www.nolax.org) — Live captions, speech and screen translation with local models or your own API keys.
 - [Read Frog](https://github.com/mengxi-ream/read-frog) — Immersive-translation browser extension with 20+ providers.
 
 ## Agents and workflow builders
