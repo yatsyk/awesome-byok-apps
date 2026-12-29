@@ -69,6 +69,7 @@ Built-in BYOK in commercial tools.
 
 ## Translation
 
+- [Insitu](https://github.com/fengfangwen061026/insitu) — Local-first bilingual PDF reader for academic papers with in-situ translation, native OCR, and flashcards.
 - [NextAI Translator](https://github.com/nextai-translator/nextai-translator) — Extension and desktop translator across many providers.
 - [Read Frog](https://github.com/mengxi-ream/read-frog) — Immersive-translation browser extension with 20+ providers.
 
