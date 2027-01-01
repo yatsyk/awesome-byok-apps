@@ -61,6 +61,7 @@ Built-in BYOK in commercial tools.
 
 - [Glarity](https://github.com/sparticleinc/chatgpt-google-summary-extension) — Browser extension that summarizes search results and YouTube.
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous research agent producing long-form reports.
+- [iReader](https://github.com/mini-page/iReader) — Offline Android speed reader with RSVP, PDF reflow, AI summarize, translate, and word define.
 - [Khoj](https://github.com/khoj-ai/khoj) — Personal AI across browser, desktop, and plugins.
 - [Novel](https://github.com/steven-tey/novel) — Notion-style editor with AI commands.
 - [OpenGrammar](https://github.com/swadhinbiswas/opengrammar) — Open-source Grammarly alternative.
